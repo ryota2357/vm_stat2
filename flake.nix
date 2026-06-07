@@ -1,7 +1,7 @@
 {
   description = "vm_stat2: An improved vm_stat command for macOS";
 
-  inputs.nixpkgs.url = "github:nixos/nixpkgs?ref=nixpkgs-25.11-darwin";
+  inputs.nixpkgs.url = "github:nixos/nixpkgs?ref=nixpkgs-26.05-darwin";
 
   outputs =
     { self, nixpkgs }:
